@@ -1,0 +1,379 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>L'ÉLIXIR CITRON | Ultra-Premium Cold-Pressed Lemon Juice</title>
+  <meta name="description" content="Experience the pinnacle of cold-pressed organic lemon juice. An image-sequence journey through botanical purity, bioactive nutrients, and artisanal extraction." />
+  
+  <!-- Google Fonts: Cormorant Garamond (Serif Display) + Plus Jakarta Sans (Sans UI) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  
+  <link rel="stylesheet" href="/styles/main.css" />
+</head>
+<body class="loading-state">
+
+  <!-- ========================================== -->
+  <!-- 1. PRELOADER SCREEN                        -->
+  <!-- ========================================== -->
+  <div id="preloader" class="preloader">
+    <div class="preloader-content">
+      <div class="preloader-brand">
+        <!-- LOGO PLACEHOLDER: Replace SVG or text with official brand mark -->
+        <span class="brand-sub">EST. 2026 • SICILY, ITALY</span>
+        <h1 class="brand-title">L'ÉLIXIR CITRON</h1>
+      </div>
+      
+      <div class="loader-track">
+        <div id="loader-bar" class="loader-bar"></div>
+      </div>
+      
+      <div class="loader-status">
+        <span id="loader-step" class="loader-step">PRELOADING BOTANICAL FRAMES...</span>
+        <span id="loader-percent" class="loader-percent">0%</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- ========================================== -->
+  <!-- 2. HEADER / NAVIGATION                      -->
+  <!-- ========================================== -->
+  <header id="navbar" class="navbar">
+    <div class="nav-container">
+      <a href="#" class="nav-logo" aria-label="L'ÉLIXIR CITRON Home">
+        <!-- LOGO PLACEHOLDER -->
+        <span class="logo-mark">⚡</span>
+        <span class="logo-text">L'ÉLIXIR CITRON</span>
+      </a>
+      
+      <nav class="nav-links">
+        <a href="#squeeze" class="nav-link">Extraction</a>
+        <a href="#vitamins" class="nav-link">Nutrients</a>
+        <a href="#craft" class="nav-link">Craft</a>
+        <a href="#reveal" class="nav-link">The Elixir</a>
+      </nav>
+      
+      <div class="nav-actions">
+        <a href="#reveal" class="btn btn-primary magnetic-btn" id="nav-cta">
+          <span class="btn-text">Reserve Elixir</span>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <!-- ========================================== -->
+  <!-- 3. SCROLL-SEQUENCE PINNED CONTAINER        -->
+  <!-- ========================================== -->
+  <main id="main-content">
+    <section id="scroll-sequence" class="scroll-sequence-section">
+      <div class="sticky-wrapper">
+        
+        <!-- THE CANVAS CENTERPIECE -->
+        <canvas id="hero-canvas" class="hero-canvas"></canvas>
+
+        <!-- SVG overlay for dynamic connector lines to nutrient badges -->
+        <svg id="svg-connectors" class="svg-connectors" xmlns="http://www.w3.org/2000/svg">
+          <path id="line-vit-c" class="connector-line" d="M0,0 L0,0" />
+          <path id="line-potassium" class="connector-line" d="M0,0 L0,0" />
+          <path id="line-folate" class="connector-line" d="M0,0 L0,0" />
+          <path id="line-vit-b6" class="connector-line" d="M0,0 L0,0" />
+          <path id="line-flavonoids" class="connector-line" d="M0,0 L0,0" />
+        </svg>
+
+        <!-- FLOATING NUTRIENT LABELS (Frames 24–53) -->
+        <div id="nutrient-container" class="nutrient-container">
+          <div class="nutrient-pill pill-vit-c" id="pill-vit-c" data-frame-start="24" data-frame-end="53">
+            <span class="pill-dot"></span>
+            <div class="pill-content">
+              <span class="pill-title">Vitamin C</span>
+              <span class="pill-value">~40mg / 100ml</span>
+            </div>
+          </div>
+
+          <div class="nutrient-pill pill-potassium" id="pill-potassium" data-frame-start="27" data-frame-end="53">
+            <span class="pill-dot"></span>
+            <div class="pill-content">
+              <span class="pill-title">Potassium</span>
+              <span class="pill-value">~135mg</span>
+            </div>
+          </div>
+
+          <div class="nutrient-pill pill-folate" id="pill-folate" data-frame-start="31" data-frame-end="53">
+            <span class="pill-dot"></span>
+            <div class="pill-content">
+              <span class="pill-title">Folate (B9)</span>
+              <span class="pill-value">~8mcg</span>
+            </div>
+          </div>
+
+          <div class="nutrient-pill pill-vit-b6" id="pill-vit-b6" data-frame-start="35" data-frame-end="53">
+            <span class="pill-dot"></span>
+            <div class="pill-content">
+              <span class="pill-title">Vitamin B6</span>
+              <span class="pill-value">Metabolic Catalyst</span>
+            </div>
+          </div>
+
+          <div class="nutrient-pill pill-flavonoids" id="pill-flavonoids" data-frame-start="39" data-frame-end="53">
+            <span class="pill-dot"></span>
+            <div class="pill-content">
+              <span class="pill-title">Bio-Flavonoids</span>
+              <span class="pill-value">Eriocitrin & Hesperidin</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- OVERLAY NARRATIVE CHAPTERS -->
+        <div class="chapters-container">
+          
+          <!-- CHAPTER 1: Hero / Squeeze (Frames 1–23) -->
+          <article class="chapter-card chapter-1" id="chapter-1">
+            <div class="chapter-badge">CHAPTER I • THE PRESS</div>
+            <h1 class="chapter-headline reveal-text">Pure Cold-Pressed Essence.</h1>
+            <p class="chapter-body">
+              <!-- COPYWRITING PLACEHOLDER: Replace with final brand story -->
+              Harvested at peak dawn in Siracusa groves. Single-origin Femminello lemons squeezed slowly without thermal heat to preserve live cellular enzymes.
+            </p>
+            <div class="scroll-cue">
+              <span class="cue-mouse"></span>
+              <span class="cue-text">SCROLL TO UNLOCK NECTAR</span>
+            </div>
+          </article>
+
+          <!-- CHAPTER 2: Falling Drop (Frames 24–53) -->
+          <article class="chapter-card chapter-2" id="chapter-2">
+            <div class="chapter-badge">CHAPTER II • BIOACTIVE REVEAL</div>
+            <h2 class="chapter-headline reveal-text">Concentrated Vitality.</h2>
+            <p class="chapter-body">
+              Every golden droplet contains a dense, unpasteurized spectrum of essential micronutrients and natural electrolytes.
+            </p>
+          </article>
+
+          <!-- CHAPTER 3: Drops Into Bottle (Frames 54–75) -->
+          <article class="chapter-card chapter-3" id="chapter-3">
+            <div class="chapter-badge">CHAPTER III • BOTANICAL NECTAR</div>
+            <h2 class="chapter-headline reveal-text">Zero Additives. Pure Light.</h2>
+            <p class="chapter-body">
+              No added sugars, no preservatives, no concentrate reconstituted with tap water. Only unfiltered, pure citrus radiance.
+            </p>
+          </article>
+
+          <!-- CHAPTER 4: Bottle Fills (Frames 76–101) -->
+          <article class="chapter-card chapter-4" id="chapter-4">
+            <div class="chapter-badge">CHAPTER IV • ARTISANAL FILL</div>
+            <h2 class="chapter-headline reveal-text">Micro-Batched In Glass.</h2>
+            <p class="chapter-body">
+              Flowing smoothly into inert apothecary flint glass to prevent oxidation and ensure pristine taste longevity.
+            </p>
+          </article>
+
+          <!-- CHAPTER 5: Cap & Product Reveal (Frames 102–127) -->
+          <article class="chapter-card chapter-5" id="chapter-5">
+            <div class="chapter-badge">CHAPTER V • THE REVEAL</div>
+            <h2 class="chapter-headline reveal-text">L'ÉLIXIR CITRON</h2>
+            <p class="chapter-body">
+              The ultimate 500ml vintage elixir bottle. Crafted for luxury culinary infusions, ritual morning elixirs, and bespoke mixology.
+            </p>
+            <div class="product-reveal-actions">
+              <span class="product-price">$48.00 / 500ml</span>
+              <a href="#newsletter" class="btn btn-accent magnetic-btn">
+                <span class="btn-text">Shop Now</span>
+              </a>
+            </div>
+          </article>
+
+          <!-- CHAPTER 6: Splash Finale / CTA (Frames 128–150) -->
+          <article class="chapter-card chapter-6" id="chapter-6">
+            <div class="chapter-badge">CHAPTER VI • THE AWAKENING</div>
+            <h2 class="chapter-headline reveal-text">Awaken Your Senses.</h2>
+            <p class="chapter-body">
+              Experience citrus in its purest form. Small-batch pressings reserved monthly for connoisseurs worldwide.
+            </p>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 4. CRAFTSMANSHIP & FEATURES GRID          -->
+    <!-- ========================================== -->
+    <section id="craft" class="section-craftsmanship">
+      <div class="container">
+        <div class="section-header text-center">
+          <span class="section-subtitle">THE BOTANICAL METHOD</span>
+          <h2 class="section-title">Engineered by Nature. Refined by Hand.</h2>
+        </div>
+
+        <div class="grid grid-3">
+          <!-- CARD 1 -->
+          <div class="feature-card">
+            <div class="card-icon">🍊</div>
+            <h3 class="card-title">Femminello Siracusano</h3>
+            <p class="card-text">
+              Hand-harvested strictly from ancient volcanic groves along the Ionian coast, celebrated for high essential oil content and delicate acidity.
+            </p>
+          </div>
+
+          <!-- CARD 2 -->
+          <div class="feature-card">
+            <div class="card-icon">❄️</div>
+            <h3 class="card-title">Hydro-Cold Pressing</h3>
+            <p class="card-text">
+              Pneumatic extraction at 4°C prevents friction heating, safeguarding fragile antioxidants and volatile terpenes from degrading.
+            </p>
+          </div>
+
+          <!-- CARD 3 -->
+          <div class="feature-card">
+            <div class="card-icon">✨</div>
+            <h3 class="card-title">Violet Glass Storage</h3>
+            <p class="card-text">
+              Housed in biophotonic UV glass bottles that block the complete spectrum of visible light while allowing beneficial violet waves to enter.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 5. TASTING & NUTRITION NOTES               -->
+    <!-- ========================================== -->
+    <section id="tasting" class="section-tasting">
+      <div class="container">
+        <div class="tasting-wrapper">
+          <div class="tasting-content">
+            <span class="section-subtitle">SENSORY PROFILE</span>
+            <h2 class="section-title">Crisp Brightness with Floral Under-Notes</h2>
+            <p class="tasting-description">
+              Unlike harsh commercial concentrates, L'ÉLIXIR CITRON offers a harmonious balance of tart lemon oil aroma, velvet body, and clean botanical finish.
+            </p>
+            
+            <div class="flavor-bars">
+              <div class="flavor-bar-item">
+                <div class="flavor-label">
+                  <span>Acidity & Zest</span>
+                  <span>96%</span>
+                </div>
+                <div class="flavor-track"><div class="flavor-fill" style="width: 96%"></div></div>
+              </div>
+
+              <div class="flavor-bar-item">
+                <div class="flavor-label">
+                  <span>Essential Oil Aroma</span>
+                  <span>92%</span>
+                </div>
+                <div class="flavor-track"><div class="flavor-fill" style="width: 92%"></div></div>
+              </div>
+
+              <div class="flavor-bar-item">
+                <div class="flavor-label">
+                  <span>Enzyme Potency</span>
+                  <span>99%</span>
+                </div>
+                <div class="flavor-track"><div class="flavor-fill" style="width: 99%"></div></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tasting-badge-card">
+            <div class="badge-inner">
+              <span class="badge-number">100%</span>
+              <span class="badge-label">RAW ORGANIC LEMON JUICE</span>
+              <p class="badge-subtext">Zero added water, sugars, or citric acid powders.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 6. PRESS & REVIEWS                         -->
+    <!-- ========================================== -->
+    <section class="section-press">
+      <div class="container">
+        <div class="press-quotes-grid">
+          <blockquote class="press-quote">
+            <p>“The Hermès of citrus elixirs. Redefining what raw cold-pressed juice can feel like in fine dining.”</p>
+            <cite>— VOGUE GASTRONOMY</cite>
+          </blockquote>
+          <blockquote class="press-quote">
+            <p>“A masterpiece of visual branding and unyielding botanical quality.”</p>
+            <cite>— ARCHITECTURAL DIGEST</cite>
+          </blockquote>
+        </div>
+      </div>
+    </section>
+
+    <!-- ========================================== -->
+    <!-- 7. NEWSLETTER & CTA                        -->
+    <!-- ========================================== -->
+    <section id="newsletter" class="section-newsletter">
+      <div class="container text-center">
+        <div class="newsletter-card">
+          <span class="section-subtitle">MONTHLY ALLOCATION</span>
+          <h2 class="section-title">Join The Private Reserve</h2>
+          <p class="newsletter-text">
+            Because our pressings are strictly seasonal, each batch is capped at 1,000 bottles per harvest. Subscribe to receive priority dispatch notifications.
+          </p>
+
+          <form id="newsletter-form" class="newsletter-form">
+            <input type="email" id="email-input" class="newsletter-input" placeholder="Enter your email address..." required />
+            <button type="submit" class="btn btn-primary magnetic-btn">
+              <span class="btn-text">Request Access</span>
+            </button>
+          </form>
+          <div id="form-success" class="form-success" style="display: none;">
+            ✓ Thank you. You have been added to the Sicilian harvest allocation list.
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ========================================== -->
+  <!-- 8. FOOTER                                  -->
+  <!-- ========================================== -->
+  <footer id="footer" class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <span class="brand-title">L'ÉLIXIR CITRON</span>
+          <p class="footer-tagline">Artisanal Cold-Pressed Botanical Juices</p>
+        </div>
+
+        <div class="footer-nav">
+          <div class="footer-col">
+            <h4>EXPLORE</h4>
+            <a href="#scroll-sequence">The Story</a>
+            <a href="#craft">Craftsmanship</a>
+            <a href="#tasting">Sensory Profile</a>
+          </div>
+          <div class="footer-col">
+            <h4>LEGAL</h4>
+            <a href="#">Privacy Policy</a>
+            <a href="#">Terms of Service</a>
+            <a href="#">Organic Certification</a>
+          </div>
+          <div class="footer-col">
+            <h4>SOCIAL</h4>
+            <a href="#">Instagram</a>
+            <a href="#">LinkedIn</a>
+            <a href="#">Vimeo</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 L'ÉLIXIR CITRON. All rights reserved. Designed with precision.</p>
+        <span class="footer-credit">Agency-Grade Parallax Canvas Edition</span>
+      </div>
+    </div>
+  </footer>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>
